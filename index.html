@@ -163,6 +163,21 @@
             font-weight: 400;
         }
 
+        .paper-coauthor {
+            font-size: 0.94rem;
+            color: var(--text-muted);
+        }
+
+        .paper-coauthor a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .paper-coauthor a:hover {
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
         .paper-actions {
             margin-top: 8px;
             font-size: 0.92rem;
@@ -178,7 +193,7 @@
             border: none;
             padding: 0;
             font: inherit;
-            color: var(--text-muted);
+            color: var(--accent);
             cursor: pointer;
             display: inline-flex;
             align-items: center;
@@ -186,7 +201,7 @@
         }
 
         .abstract-toggle:hover {
-            color: #1a202c;
+            color: #1a365d;
         }
 
         .paper-actions a {
@@ -285,21 +300,18 @@
             <nav>
                 <a href="#research">Research</a>
                 <a href="#projects">Projects</a>
-                <a href="cv.pdf">CV</a>
+                <a href="cv.pdf" target="_blank" rel="noopener noreferrer">CV</a>
             </nav>
         </header>
 
         <!-- ================= BIO SECTION ================= -->
         <section class="bio-grid">
-            <!-- Simpan foto portrait (rasio 4:5) di folder yang sama dengan nama photo.jpg -->
-            <img src="photo.jpg" alt="Profile Photo" class="profile-photo" />
+            <img src="photo.jpg" alt="Ahmad Fikri Afandi" class="profile-photo" />
 
             <div class="bio-text">
                 <p>
                     I am an undergraduate student in Development Economics at Sultan Ageng Tirtayasa University. My
-                    research focuses
-                    on monetary economics,
-                    macroeconomics, and empirical asset pricing.
+                    research focuses on monetary economics, macroeconomics, and empirical asset pricing.
                 </p>
                 <p>
                     My current work uses granular institutional holdings data to study how offsetting portfolio
@@ -310,7 +322,7 @@
                     inflation narratives and asymmetric policy-rate responses.
                 </p>
                 <p>
-                    Email: <a href="mailto:your.email@domain.com">afandiahmadfikri@gmail.com</a>
+                    Email: <a href="mailto:afandiahmadfikri@gmail.com">afandiahmadfikri@gmail.com</a>
                 </p>
                 <p class="note-muted">
                     Please contact me if you have any challenges accessing materials listed on this page.
@@ -323,12 +335,12 @@
             <h2>Research</h2>
         </div>
 
-        <!-- Kotak Sorotan Utama (Writing Sample) -->
+        <!-- Featured Writing Sample -->
         <div class="featured-box">
             <div class="featured-label">Writing Sample</div>
             <div>
-                <a href="https://dx.doi.org/10.2139/ssrn.7736878"
-                    target="_blank" class="paper-title">
+                <a href="https://dx.doi.org/10.2139/ssrn.7736878" target="_blank" rel="noopener noreferrer"
+                    class="paper-title">
                     Equilibrium Selection, Debt Maturity, and U.S. Inflation Dynamics
                 </a>
             </div>
@@ -336,8 +348,9 @@
                 <button class="abstract-toggle" onclick="toggleAbstract('abs-1')">
                     Abstract <span id="arrow-abs-1">▾</span>
                 </button>
-                <a href="https://dx.doi.org/10.2139/ssrn.7736878"
-                    target="_blank">Paper Link</a>
+                <a href="https://dx.doi.org/10.2139/ssrn.7736878" target="_blank" rel="noopener noreferrer">
+                    Paper Link
+                </a>
             </div>
             <div id="abs-1" class="abstract-content">
                 Can an equilibrium-selection framework better explain U.S. inflation dynamics following monetary
@@ -353,14 +366,15 @@
                 in monetary policy transmission.
             </div>
         </div>
-        <!-- Sub-bagian 1: Publications -->
+
+        <!-- Publications -->
         <h3 class="sub-heading">Publications</h3>
         <ul class="paper-list">
             <li class="paper-item">
                 <span class="paper-num">[1]</span>
                 <div class="paper-meta">
-                    <a href="https://bulletin.bmeb-bi.org/bmeb/vol29/iss4/1/"
-                        target="_blank" class="paper-title">
+                    <a href="https://bulletin.bmeb-bi.org/bmeb/vol29/iss4/1/" target="_blank" rel="noopener noreferrer"
+                        class="paper-title">
                         Forecasting Indonesia’s Inflation Using Machine Learning: A Policy-Oriented Comparison with
                         Traditional Models
                     </a><br />
@@ -369,16 +383,24 @@
                         <button class="abstract-toggle" onclick="toggleAbstract('abs-pub-1')">
                             Abstract <span id="arrow-abs-pub-1">▾</span>
                         </button>
-                        <a href="https://bulletin.bmeb-bi.org/bmeb/vol29/iss4/1/"
-                            target="_blank">Paper Link</a>
+                        <a href="https://bulletin.bmeb-bi.org/bmeb/vol29/iss4/1/" target="_blank"
+                            rel="noopener noreferrer">Paper Link</a>
                     </div>
                     <div id="abs-pub-1" class="abstract-content">
-                        This paper evaluates the predictive precision of deep learning architectures against robust econometric frameworks for forecasting Indonesia’s inflation. Using the Narayan and Popp (2010) structural break unit root test and the Westerlund and Narayan (WN) predictive regression framework as a robust linear benchmark, the study finds that the multivariate LSTM model significantly outperforms the ARIMA, SARIMA, ARIMAX, and WN benchmarks. The results also suggest that the LSTM captures non-linear “pass-through” effects from global energy shocks. An LSTMbased early-warning system can therefore provide useful insights for Bank Indonesia in calibrating monetary policy amid macroeconomic instability.
+                        This paper evaluates the predictive precision of deep learning architectures against robust
+                        econometric frameworks for forecasting Indonesia’s inflation. Using the Narayan and Popp (2010)
+                        structural break unit root test and the Westerlund and Narayan (WN) predictive regression
+                        framework as a robust linear benchmark, the study finds that the multivariate LSTM model
+                        significantly outperforms the ARIMA, SARIMA, ARIMAX, and WN benchmarks. The results also suggest
+                        that the LSTM captures non-linear “pass-through” effects from global energy shocks. An
+                        LSTM-based early-warning system can therefore provide useful insights for Bank Indonesia in
+                        calibrating monetary policy amid macroeconomic instability.
                     </div>
                 </div>
             </li>
         </ul>
-        <!-- Sub-bagian 1: Working Papers / Under Review -->
+
+        <!-- Working Papers -->
         <h3 class="sub-heading">Working Papers</h3>
         <ul class="paper-list">
 
@@ -386,17 +408,18 @@
             <li class="paper-item">
                 <span class="paper-num">[1]</span>
                 <div class="paper-meta">
-                    <a href="Inside Bank Indonesia.pdf"
-                        target="_blank" class="paper-title">Inside Bank Indonesia: Inflation Narratives, Beliefs, and Asymmetric Policy Responses</a><br />
-                    <span class="paper-coauthor">(with <a href="https://feb.untirta.ac.id/dosen/7bbbe183-9dd5-486b-9ace-c0d5bf9daf6d?locale=id" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">Prof. Cep Jandi Anwar</a>)</span><br />
+                    <a href="Inside Bank Indonesia.pdf" target="_blank" rel="noopener noreferrer" class="paper-title">
+                        Inside Bank Indonesia: Inflation Narratives, Beliefs, and Asymmetric Policy Responses
+                    </a><br />
+                    <span class="paper-coauthor">(with <a
+                            href="https://feb.untirta.ac.id/dosen/7bbbe183-9dd5-486b-9ace-c0d5bf9daf6d?locale=id"
+                            target="_blank" rel="noopener noreferrer">Prof. Cep Jandi Anwar</a>)</span><br />
                     <span class="paper-venue">Under Review, Central Bank Review</span>
                     <div class="paper-actions">
-                        <button class="abstract-toggle" style="color: var(--accent);"
-                            onclick="toggleAbstract('abs-wp-1')">
+                        <button class="abstract-toggle" onclick="toggleAbstract('abs-wp-1')">
                             Abstract <span id="arrow-abs-wp-1">▾</span>
                         </button>
-                        <a href="Inside Bank Indonesia.pdf"
-                            target="_blank">Paper Link</a>
+                        <a href="Inside Bank Indonesia.pdf" target="_blank" rel="noopener noreferrer">Paper Link</a>
                     </div>
                     <div id="abs-wp-1" class="abstract-content">
                         Does Bank Indonesia respond symmetrically to demand- and supply-related inflation pressures? We
@@ -413,22 +436,23 @@
                 </div>
             </li>
 
+            <!-- Working Paper 2 -->
             <li class="paper-item">
                 <span class="paper-num">[2]</span>
                 <div class="paper-meta">
-                    <a href="https://dx.doi.org/10.2139/ssrn.7736878"
-                        target="_blank" class="paper-title">Equilibrium Selection, Debt Maturity,
-                        and U.S. Inflation Dynamics</a><br />
+                    <a href="https://dx.doi.org/10.2139/ssrn.7736878" target="_blank" rel="noopener noreferrer"
+                        class="paper-title">
+                        Equilibrium Selection, Debt Maturity, and U.S. Inflation Dynamics
+                    </a><br />
                     <span class="paper-venue">Under Review, Latin American Journal of Central Banking</span>
                     <div class="paper-actions">
-                        <button class="abstract-toggle" style="color: var(--accent);"
-                            onclick="toggleAbstract('abs-wp-1')">
-                            Abstract <span id="arrow-abs-wp-1">▾</span>
+                        <button class="abstract-toggle" onclick="toggleAbstract('abs-wp-2')">
+                            Abstract <span id="arrow-abs-wp-2">▾</span>
                         </button>
-                        <a href="https://dx.doi.org/10.2139/ssrn.7736878"
-                            target="_blank">Paper Link</a>
+                        <a href="https://dx.doi.org/10.2139/ssrn.7736878" target="_blank"
+                            rel="noopener noreferrer">Paper Link</a>
                     </div>
-                    <div id="abs-wp-1" class="abstract-content">
+                    <div id="abs-wp-2" class="abstract-content">
                         Can an equilibrium-selection framework better explain U.S. inflation dynamics following monetary
                         tightening than a traditional Taylor rule, and how do fiscal conditions shape this response?
                         Using U.S. quarterly data from 1990 to 2025 and high-frequency identified monetary policy
@@ -444,87 +468,64 @@
                 </div>
             </li>
 
-            <!-- Working Paper 2 -->
-            <li class="paper-item">
-                <span class="paper-num">[3]</span>
-                <div class="paper-meta">
-                    <a href="https://www.dropbox.com/scl/fi/73zwe2oxv3uilw26vs7ia/Working-Paper-Aggregate-Illusion.pdf?rlkey=bg06u4ratsfarn4x45ph6yfmm&st=3oj31t1b&dl=0" target="_blank" class="paper-title">Aggregate Inertia and Heterogeneous
-                        Institutional Rebalancing: Evidence from Macro-Financial Shocks</a><br />
-                    <span class="paper-venue">Under Review, Bulletin of Monetary Economics and Banking</span>
-                    <div class="paper-actions">
-                        <button class="abstract-toggle" style="color: var(--accent);"
-                            onclick="toggleAbstract('abs-wp-2')">
-                            Abstract <span id="arrow-abs-wp-2">▾</span>
-                        </button>
-                    </div>
-                    <div id="abs-wp-2" class="abstract-content">
-                        We study how institutional investors rebalance equity portfolios after macro-financial shocks.
-                        Using granular holdings data at the manager–stock–quarter level from 2015Q1 to 2025Q4, we
-                        estimate dynamic responses of returns and portfolio-weight changes to shifts in the Federal
-                        Funds Rate, economic policy uncertainty, and market volatility. While stock returns respond
-                        strongly, aggregate portfolio weights show little adjustment. This apparent stability masks a
-                        systematic offsetting-rebalancing mechanism beneath the aggregate surface, where active and
-                        passive managers adjust their portfolios in opposite directions, leaving the net aggregate
-                        quantity response statistically indistinguishable from zero. Our results point to an aggregate
-                        illusion, demonstrating that macro-level market stability coexists with and is inherently
-                        insulated by heterogeneous portfolio adjustments across competing institutional investor
-                        mandates.
-                    </div>
-                </div>
-            </li>
-
-        </ul>
-
-      <!-- Sub-bagian 2: Work in Progress -->
+            <!-- Works in Progress -->
         <h3 class="sub-heading">Works in Progress</h3>
         <ul class="paper-list">
             <li class="paper-item">
                 <span class="paper-num">[1]</span>
                 <div class="paper-meta">
-                    <span class="paper-title">The Indonesian Stock Market Is Inelastic</span><br />
+                    <span class="paper-title-plain">The Indonesian Stock Market Is Inelastic</span><br />
                     <div class="paper-actions">
-                        <button class="abstract-toggle" style="color: var(--accent);"
-                            onclick="toggleAbstract('abs-wip-1')">
+                        <button class="abstract-toggle" onclick="toggleAbstract('abs-wip-1')">
                             Abstract <span id="arrow-abs-wip-1">▾</span>
                         </button>
                     </div>
                     <div id="abs-wip-1" class="abstract-content">
-                        This paper examines the Inelastic Markets Hypothesis in Indonesia using security-level ownership data from KSEI and index rebalancing events on the Indonesia Stock Exchange. Using Granular Instrumental Variables, I find that aggregate estimates can be misleading because local retail investors often trade against foreign fund flows. After accounting for strategic holdings, the estimated price multiplier becomes more consistent with international evidence. At the investor level, local institutions and other foreign investors play an important role in absorbing foreign fund flows. Index rebalancing also reveals different market responses between the LQ45 and IDX30 indices. Adjusting for distortions caused by physical share certificates (warkat) produces more precise estimates of price impact, with the effects concentrated in liquid, large-cap stocks.
+                        This paper examines the Inelastic Markets Hypothesis in Indonesia using security-level ownership
+                        data from KSEI and index rebalancing events on the Indonesia Stock Exchange. Using Granular
+                        Instrumental Variables, I find that aggregate estimates can be misleading because local retail
+                        investors often trade against foreign fund flows. After accounting for strategic holdings, the
+                        estimated price multiplier becomes more consistent with international evidence. At the investor
+                        level, local institutions and other foreign investors play an important role in absorbing
+                        foreign fund flows. Index rebalancing also reveals different market responses between the LQ45
+                        and IDX30 indices. Adjusting for distortions caused by physical share certificates (warkat)
+                        produces more precise estimates of price impact, with the effects concentrated in liquid,
+                        large-cap stocks.
                     </div>
                 </div>
             </li>
         </ul>
 
-        <!-- ================= PROJECTS / SOFTWARE SECTION ================= -->
+        <!-- ================= PROJECTS SECTION ================= -->
         <div id="projects" class="section-divider">
-            <h2>Projects &amp; Software</h2>
+            <h2>Projects</h2>
         </div>
 
         <div class="project-item">
-            <a href="https://datamintai.tech" target="_blank" class="paper-title">DataMint</a>
-            <span class="paper-venue"> — Creator &amp; Lead Developer (2026)</span>
+            <span class="paper-title-plain"><strong>DataMint (DataMintAI)</strong></span>
             <p>
-                An AI-assisted macroeconomic data synthesis platform designed to retrieve, harmonize, and export
-                multi-frequency time-series datasets across institutional registries including FRED, IMF, World Bank
-                WDI, Bank Indonesia, and BPS. Engineered natural-language query parsing, automated calendar-date and
-                frequency alignment, interactive cross-country visualizers, and scheduled data-monitoring pipelines into
-                analysis-ready tabular formats.
+                An AI-powered economic dataset synthesis and research sandbox web application prototyped in Streamlit.
             </p>
         </div>
 
-        <script>
-            function toggleAbstract(id) {
-                const box = document.getElementById(id);
-                const arrow = document.getElementById('arrow-' + id);
-                if (box.classList.contains('open')) {
-                    box.classList.remove('open');
-                    arrow.textContent = '▾';
-                } else {
-                    box.classList.add('open');
-                    arrow.textContent = '▴';
-                }
-            }
-        </script>
+        <div class="project-item">
+            <span class="paper-title-plain"><strong>NextOpportunities</strong></span>
+            <p>
+                A web directory platform aggregating scholarship and student exchange information, requirements,
+                deadlines, and application links.
+            </p>
+        </div>
+
+    </div>
+
+    <script>
+        function toggleAbstract(id) {
+            const content = document.getElementById(id);
+            const arrow = document.getElementById('arrow-' + id);
+            const isOpen = content.classList.toggle('open');
+            arrow.textContent = isOpen ? '▴' : '▾';
+        }
+    </script>
 </body>
 
 </html>
